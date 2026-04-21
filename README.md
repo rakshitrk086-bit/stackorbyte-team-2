@@ -1,16 +1,40 @@
 # stackorbyte-team-2
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# StackOrbyte Team 2 - School Dashboard UI
 
-Currently, two official plugins are available:
+A modern, responsive React school dashboard built with Vite and Tailwind CSS. This application features a premium UI design incorporating dynamic announcements, image carousels, and live updates.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Announcement Marquee**: A continuously scrolling, interactive banner at the top of the dashboard.
+- **Image Carousel**: An auto-sliding photo gallery utilizing smooth fade transitions and custom navigation.
+- **Live Updates**: A vertical, auto-scrolling notification panel that pauses on hover.
+- **Modern UI/UX**: Designed with smooth gradients, soft shadows, rounded borders, and dynamic animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework**: React 18 (Vite)
+- **Styling**: Tailwind CSS v4
+- **Animations**: Framer Motion
+- **Carousel**: Swiper.js
+- **Icons**: Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ How to Run Locally
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/rakshitrk086-bit/stackorbyte-team-2.git
+   cd stackorbyte-team-2
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **View in browser**: Open `http://localhost:5173` in your web browser.
